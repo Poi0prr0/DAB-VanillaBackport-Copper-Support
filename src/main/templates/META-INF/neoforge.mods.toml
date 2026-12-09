@@ -1,0 +1,42 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="dabvanillabackportcoppersupport"
+version="1.0.0"
+displayName="Detail Armor Bar Reconstructed: Vanilla Backport - Copper Support"
+logoFile="icon.png"
+logoBlur=false
+authors="Poi0prr0"
+description='''
+This mod makes the copper armor set from the Vanilla Backport Mod compatible with Detailed Armor Bar Reconstructed Mod.
+'''
+
+[[dependencies.dabvanillabackportcoppersupport]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.dabvanillabackportcoppersupport]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1]"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.dabvanillabackportcoppersupport]]
+    modId="detailab"
+    type="required"
+    versionRange="*"
+    ordering="AFTER"
+    side="CLIENT"
+
+[[dependencies.dabvanillabackportcoppersupport]]
+    modId="vanillabackport"
+    type="required"
+    versionRange="*"
+    ordering="AFTER"
+    side="BOTH"

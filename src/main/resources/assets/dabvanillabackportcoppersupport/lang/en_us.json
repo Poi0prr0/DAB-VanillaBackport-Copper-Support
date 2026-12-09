@@ -1,0 +1,13 @@
+{
+  "itemGroup.dabvanillabackportcoppersupport": "Example Mod Tab",
+  "block.dabvanillabackportcoppersupport.example_block": "Example Block",
+  "item.dabvanillabackportcoppersupport.example_item": "Example Item",
+
+  "dabvanillabackportcoppersupport.configuration.title": "DAB: Vanilla Backport - Copper Support Configs",
+  "dabvanillabackportcoppersupport.configuration.section.dabvanillabackportcoppersupport.common.toml": "DAB: Vanilla Backport - Copper Support Configs",
+  "dabvanillabackportcoppersupport.configuration.section.dabvanillabackportcoppersupport.common.toml.title": "DAB: Vanilla Backport - Copper Support Configs",
+  "dabvanillabackportcoppersupport.configuration.items": "Item List",
+  "dabvanillabackportcoppersupport.configuration.logDirtBlock": "Log Dirt Block",
+  "dabvanillabackportcoppersupport.configuration.magicNumberIntroduction": "Magic Number Text",
+  "dabvanillabackportcoppersupport.configuration.magicNumber": "Magic Number"
+}
